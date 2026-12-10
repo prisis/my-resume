@@ -115,11 +115,11 @@ importers:
         specifier: 2.0.3
         version: 2.0.3
       '@fontsource/noto-sans-sc':
+        specifier: ^5.3.2
+        version: 5.3.2
+      '@fontsource/nunito':
         specifier: ^5.3.1
         version: 5.3.1
-      '@fontsource/nunito':
-        specifier: ^5.3.0
-        version: 5.3.0
       '@octokit/rest':
         specifier: ^22.0.1
         version: 22.0.1
@@ -799,11 +799,11 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fontsource/noto-sans-sc@5.3.1':
-    resolution: {integrity: sha512-YxZ/VWAWo9FWzH08Q6fGTzIW6vYNP2TMhUFCnfhlimbhdXnWrxJLrzX3KWt2FKnV0s8XiM5vjpGHQiyFRlTj0w==}
+  '@fontsource/noto-sans-sc@5.3.2':
+    resolution: {integrity: sha512-xtDKISO6CeW/gY7TlhAl6DGonszf4cxSqUyqeEOev+JjnKyJBVvnGq9ldXCyypcO3np86qI48Y8EYSwQ++sj2w==}
 
-  '@fontsource/nunito@5.3.0':
-    resolution: {integrity: sha512-vw9TaTQJ/zpEpKrsODuPmOvaVjXgdda6B+xXA4YqjrdeJ62MLgVoDerdRXFQHyBnSCt2yQ2nHKCHPP/Pv7Xq4Q==}
+  '@fontsource/nunito@5.3.1':
+    resolution: {integrity: sha512-3/rJbalkzyF1Hj6lXnS15AJc+B8fLWLmSGtseDLYFKaNyamJXz6fMNUMbvpnkAQShRaLiS+su5t7oap4UpvlIA==}
 
   '@html-eslint/core@0.64.0':
     resolution: {integrity: sha512-Iz5x4jRDmcmpdYsYjcw213J/pXZjB8RZ7wIpAmtqGuf7IJX2JwyhfJvTqvuSFYtvHKMMl7Jt0LzmmTklaMuFsQ==}
@@ -8308,9 +8308,9 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource/noto-sans-sc@5.3.1': {}
+  '@fontsource/noto-sans-sc@5.3.2': {}
 
-  '@fontsource/nunito@5.3.0': {}
+  '@fontsource/nunito@5.3.1': {}
 
   '@html-eslint/core@0.64.0':
     dependencies:
