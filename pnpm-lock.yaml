@@ -152,8 +152,8 @@ importers:
         specifier: ^29.0.1
         version: 29.0.1(@eslint/css@2.0.1)(@typescript-eslint/eslint-plugin@8.66.0(@typescript-eslint/parser@8.66.0(eslint@10.14.0(jiti@2.6.1))(typescript@7.0.2))(eslint@10.14.0(jiti@2.6.1))(typescript@7.0.2))(@typescript-eslint/utils@8.71.1(eslint@10.14.0(jiti@2.6.1))(typescript@7.0.2))(@visulima/yaml@1.0.0)(eslint@10.14.0(jiti@2.6.1))(json5@2.2.3)(jsonc-parser@3.3.1)(typescript@7.0.2)(vitest@4.1.12(@types/node@26.6.5)(vite@8.4.0(@types/node@26.6.5)(esbuild@0.28.2)(jiti@2.6.1)(tsx@4.23.15)(yaml@2.9.1)))(yaml@2.9.1)
       '@anolilab/prettier-config':
-        specifier: ^10.0.4
-        version: 10.0.4(prettier@3.10.2)
+        specifier: ^11.0.0
+        version: 11.0.0(prettier@3.10.2)
       '@anolilab/semantic-release-preset':
         specifier: ^12.1.2
         version: 12.1.2(@semantic-release/npm@13.2.0(semantic-release@25.0.9(typescript@7.0.2)))(semantic-release@25.0.9(typescript@7.0.2))(yaml@2.9.1)
@@ -347,8 +347,8 @@ packages:
       typescript:
         optional: true
 
-  '@anolilab/prettier-config@10.0.4':
-    resolution: {integrity: sha512-N4NI74CNxoJcl+9TyPMuOFF27JO88vgKqF0AiBdQP3wJKmLNVbgAwv+GE6aWzAR2zPNqDbUQ9mVCBaCfKC1AWw==}
+  '@anolilab/prettier-config@11.0.0':
+    resolution: {integrity: sha512-Wb116DSuYk91sIKDW2FCS5cb7ukXhWOznDItBrtr/jx+LCnEdYFwTGZuVEZ/vKt8KR7Y7+bGgAzQXNqQcxCEyQ==}
     engines: {node: '>=22.12.0 <=25.*'}
     hasBin: true
     peerDependencies:
@@ -5115,6 +5115,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -7846,7 +7847,7 @@ snapshots:
       - vitest
       - yaml
 
-  '@anolilab/prettier-config@10.0.4(prettier@3.10.2)':
+  '@anolilab/prettier-config@11.0.0(prettier@3.10.2)':
     dependencies:
       prettier: 3.10.2
 
