@@ -209,8 +209,8 @@ importers:
         specifier: ^8.5.34
         version: 8.5.34
       postcss-import:
-        specifier: ^16.2.0
-        version: 16.2.0(postcss@8.5.34)
+        specifier: ^17.0.1
+        version: 17.0.1(postcss@8.5.34)
       prettier:
         specifier: ^3.10.2
         version: 3.10.2
@@ -5115,6 +5115,7 @@ packages:
   marked-terminal@7.3.0:
     resolution: {integrity: sha512-t4rBvPsHc57uE/2nJOLmMbZCQ4tgAccAED3ngXQqW6g+TxA488JzJ+FK3lQkzBQOI1mRV/r/Kq+1ZlJ4D0owQw==}
     engines: {node: '>=16.0.0'}
+    deprecated: Contains a bug, please upgrade to 7.3.1
     peerDependencies:
       marked: '>=1 <16'
 
@@ -6160,9 +6161,9 @@ packages:
     peerDependencies:
       postcss: ^8.5.29
 
-  postcss-import@16.2.0:
-    resolution: {integrity: sha512-0mQUGlSp87Zl70K58RNwQAN1WS9plFE6KWGui9nyK6ninduMyjW/Khaoy/BpBoFTBh7ndAvAKrSKVbwy6vd/BA==}
-    engines: {node: '>=18.0.0'}
+  postcss-import@17.0.1:
+    resolution: {integrity: sha512-lthLZRa+sMc/xo+lG7TMUvOviwP9ngR0VULnvfXTyOE3JIc0mFrbjcubI6Jx52X+B3IKt9yfp6wwVWE768JezA==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
       postcss: '>=8.5.34'
 
@@ -14562,7 +14563,7 @@ snapshots:
       '@csstools/css-tokenizer': 4.0.2
       postcss: 8.5.34
 
-  postcss-import@16.2.0(postcss@8.5.34):
+  postcss-import@17.0.1(postcss@8.5.34):
     dependencies:
       postcss: 8.5.34
       postcss-value-parser: 4.2.0
